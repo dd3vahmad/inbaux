@@ -1,0 +1,20 @@
+# Env
+.env
+
+# Binaries
+bin/
+*.exe
+
+# Go build cache
+/vendor/
+
+# IDE
+.vscode/
+.idea/
+
+# Docker volumes (if mounted locally)
+.docker/
+
+# OS
+.DS_Store
+Thumbs.db
